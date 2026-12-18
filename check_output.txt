@@ -1,0 +1,7 @@
+walk mass, second and fourth moments and lower bound: 80 times
+matched three exact response means; independent split rejected
+exact inverse contrasts including rank one: 4624
+phase pair Var(log det K), rounded 0.024767986997109477
+36 direct optics cases, adjoint controls, cavity and triangle checks
+max errors in entropy identity and row reconstruction [3.42836870e-13 9.93788981e-15]
+12 spectral differentiation cases, maximum errors by derivative order [1.44328993e-14 2.28395081e-12 1.44715351e-10]
